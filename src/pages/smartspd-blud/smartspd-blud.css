@@ -1,0 +1,3670 @@
+/* ======================================================
+   SMART OFFICE SPD
+====================================================== */
+
+/* =========================
+   CONTENT
+========================= */
+.smartoffice-spd-content{
+  animation:
+    smartofficeCutiFade
+    0.25s ease;
+}
+
+@keyframes smartofficeCutiFade{
+  from{
+    opacity:0;
+    transform:
+      translateY(8px);
+  }
+  to{
+    opacity:1;
+    transform:
+      translateY(0);
+  }
+}
+
+/* ======================================================
+   HEADER - OK
+====================================================== */
+.smartoffice-smartspdblud-header-icon{
+    background:#EAF3FF;
+    color:#3B82F6;
+}
+
+/* ======================================================
+   CARD SPD - OK
+====================================================== */
+.smartoffice-spd-card{
+    background:#ffffff;
+    border:1px solid #eef2f7;
+    border-radius:18px;
+    padding:18px;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    box-shadow:
+        0 6px 18px rgba(15,23,42,.04);
+    transition:.25s;
+}
+
+.smartoffice-spd-card:hover{
+    box-shadow:
+        0 10px 28px rgba(15,23,42,.07);
+}
+
+/* ======================================================
+   FORM CARD SPD - OK
+====================================================== */
+.smartoffice-spd-form-card{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+/* ======================================================
+   SUB JUDUL SETIAP CARD - OK
+====================================================== */
+.smartoffice-spd-subtitle{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:2px;
+    font-size:16px;
+    font-weight:700;
+    color:#1e293b;
+}
+
+.smartoffice-spd-subtitle:first-child{
+    margin-top:0;
+}
+
+.smartoffice-spd-subtitle svg{
+    width:22px;
+    height:22px;
+    stroke:#2563eb;
+    fill:none;
+    stroke-width:2;
+    flex-shrink:0;
+}
+
+
+/* =========================================================
+   PROGRESS FORM SPD — MODERN CARD - OK
+========================================================= */
+.smartoffice-spd-progress-card {
+    position: relative;
+    padding: 16px 18px;
+    margin: 0 0 2px;
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, .045);
+    box-sizing: border-box;
+}
+
+/* HEADER */
+.smartoffice-spd-progress-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 8px;
+}
+
+.smartoffice-spd-progress-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+.smartoffice-spd-progress-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.smartoffice-spd-progress-title {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    min-width: 0;
+}
+
+.smartoffice-spd-progress-title strong {
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+.smartoffice-spd-progress-title span {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* PERSENTASE */
+.smartoffice-spd-progress-percent {
+    flex-shrink: 0;
+    padding: 7px 11px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 17px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+/* TRACK */
+.smartoffice-spd-progress-track {
+    width: 100%;
+    height: 9px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #e9eef5;
+}
+
+.smartoffice-spd-progress-fill {
+    width: 0%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(
+        90deg,
+        #2563eb 0%,
+        #3b82f6 60%,
+        #60a5fa 100%
+    );
+    transition: width .35s ease;
+}
+
+/* FOOTER */
+.smartoffice-spd-progress-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.smartoffice-spd-progress-live {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.smartoffice-spd-progress-live > span {
+    width: 6px;
+    height: 6px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #3b82f6;
+}
+
+
+
+/* ======================================================
+   FROM LAYOUT
+====================================================== */
+/* ======================================================
+   SMARTSPD BLUD — DATA PEGAWAI - OK
+====================================================== */
+.smartoffice-spd-card-pegawai .smartoffice-spd-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 12px;
+    column-gap: 14px;
+    width: 100%;
+    min-width: 0;
+}
+
+.smartoffice-spd-card-pegawai .smartoffice-spd-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    margin: 0;
+}
+
+.smartoffice-spd-card-pegawai label {
+    display: block;
+    margin: 0;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.smartoffice-spd-card-pegawai input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #dbe3ed;
+    border-radius: 12px;
+    background: #f8fafc;
+    color: #334155;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.4;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.smartoffice-spd-card-pegawai input:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .08);
+}
+
+.smartoffice-spd-card-pegawai input[readonly] {
+    background: #f8fafc;
+    color: #475569;
+    border-color: #e2e8f0;
+    cursor: default;
+}
+
+.smartoffice-spd-card-pegawai .required,
+.smartoffice-spd-card-perjalanan .required {
+    color: #ef4444;
+}
+
+/* ======================================================
+   SMARTSPD BLUD — DETAIL PERJALANAN - OK
+====================================================== */
+.smartoffice-spd-card-perjalanan .smartoffice-spd-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+}
+
+.smartoffice-spd-card-perjalanan .smartoffice-spd-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    margin: 0;
+}
+
+.smartoffice-spd-card-perjalanan label {
+    display: block;
+    margin: 0;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.smartoffice-spd-card-perjalanan input,
+.smartoffice-spd-card-perjalanan select,
+.smartoffice-spd-card-perjalanan textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    border: 1px solid #dbe3ed;
+    border-radius: 12px;
+    background: #f8fafc;
+    color: #334155;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.smartoffice-spd-card-perjalanan input,
+.smartoffice-spd-card-perjalanan select {
+    height: 42px;
+    padding: 0 12px;
+}
+
+.smartoffice-spd-card-perjalanan textarea {
+    min-height: 76px;
+    padding: 10px 12px;
+    resize: vertical;
+}
+
+.smartoffice-spd-card-perjalanan input:focus,
+.smartoffice-spd-card-perjalanan select:focus,
+.smartoffice-spd-card-perjalanan textarea:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .08);
+}
+
+.smartoffice-spd-card-perjalanan .smartoffice-spd-character-counter {
+    margin-top: 2px;
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: right;
+}
+
+.smartoffice-spd-card-perjalanan .smartoffice-spd-character-counter span {
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* ======================================================
+   JADWAL PERJALANAN - OK
+====================================================== */
+/* Grid */
+.smartoffice-spd-jadwal-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:16px;
+}
+
+/* Field */
+.smartoffice-spd-field{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.smartoffice-spd-field label{
+    font-size:14px;
+    font-weight:600;
+    line-height:1.3;
+    letter-spacing:.2px;
+    color:#334155;
+}
+
+.smartoffice-spd-field input,
+.smartoffice-spd-field select,
+.smartoffice-spd-field textarea{
+    width:100%;
+    border:1px solid #dbe2ea;
+    border-radius:16px;
+    background:#f8fafc;
+    font-size:14px;
+    outline:none;
+    transition:.2s ease;
+    box-sizing:border-box;
+}
+
+.smartoffice-spd-field input,
+.smartoffice-spd-field select{
+    height:46px;
+    padding:0 14px;
+}
+
+.smartoffice-spd-field textarea{
+    min-height:96px;
+    padding:12px 14px;
+    resize:none;
+    line-height:1.5;
+}
+
+.smartoffice-spd-field input:focus,
+.smartoffice-spd-field select:focus,
+.smartoffice-spd-field textarea:focus{
+    border-color:#2563eb;
+    background:#ffffff;
+    box-shadow:0 0 0 3px rgba(37,99,235,.08);
+}
+
+.smartoffice-spd-field input[readonly]{
+    background:#f8fafc;
+    color:#475569;
+    font-weight:600;
+}
+
+/* Label */
+.smartoffice-spd-card-jadwal label{
+    font-size:14px;
+    font-weight:600;
+    line-height:1.3;
+    letter-spacing:.2px;
+    color:#334155;
+}
+
+/* Input */
+.smartoffice-spd-card-jadwal input{
+    height:46px;
+}
+
+/* Readonly */
+.smartoffice-spd-card-jadwal
+input[readonly]{
+    background:#f8fafc;
+    color:#475569;
+    font-weight:600;
+}
+
+/* ======================================================
+   SMARTSPD — TIPE KEBERANGKATAN - OK
+   Premium Icon Button
+====================================================== */
+.smartoffice-spd-trip-type {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 0;
+}
+
+.smartoffice-spd-trip-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 0;
+}
+
+/* Button */
+.smartoffice-spd-trip-button {
+    box-sizing: border-box;
+    min-width: 0;
+    min-height: 68px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 12px;
+    border: 1px solid #dbe3ef;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #475569;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.3;
+    text-align: center;
+    cursor: pointer;
+    transition:
+        border-color .2s ease,
+        background .2s ease,
+        color .2s ease,
+        box-shadow .2s ease,
+        transform .2s ease;
+}
+
+/* Icon */
+.smartoffice-spd-trip-button svg {
+    display: block;
+    width: 21px;
+    height: 21px;
+    flex: 0 0 21px;
+    stroke: currentColor;
+}
+
+/* Text */
+.smartoffice-spd-trip-button span {
+    display: block;
+}
+
+/* Hover */
+.smartoffice-spd-trip-button:hover {
+    border-color: #93b4ff;
+    background: #f5f8ff;
+    color: #2563eb;
+}
+
+/* Active */
+.smartoffice-spd-trip-button.active {
+    border-color: #2563eb;
+    background: #eff6ff;
+    color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, .08);
+}
+
+/* Interaction */
+.smartoffice-spd-trip-button:active {
+    transform: scale(.985);
+}
+
+/* Default: selalu sembunyikan */
+.smartoffice-spd-trip-type
+.smartoffice-spd-trip-lock-icon {
+    display: none !important;
+}
+
+/* Tampilkan hanya ketika terkunci otomatis */
+.smartoffice-spd-trip-type
+.smartoffice-spd-trip-button.auto-locked
+.smartoffice-spd-trip-lock-icon {
+    display: block !important;
+}
+
+/* Warna gold ketika terkunci otomatis */
+.smartoffice-spd-trip-type
+.smartoffice-spd-trip-button.auto-locked {
+    background: #fff4d6;
+    border-color: #d4a017;
+    color: #8a6500;
+}
+
+/* ======================================================
+   DETAIL JADWAL PERJALANAN - OK
+====================================================== */
+/* Accordion */
+.smartoffice-spd-accordion{
+    margin-top:2px;
+    border:1px solid #e8eef5;
+    border-radius:18px;
+    overflow:hidden;
+    background:#ffffff;
+}
+
+/* Header */
+.smartoffice-spd-accordion-header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+    padding:18px 20px;
+    background:#fbfcfe;
+    border:none;
+    cursor:pointer;
+    text-align:left;
+}
+
+.smartoffice-spd-accordion-header:hover{
+    background:#f8fafc;
+}
+
+/* Title */
+.smartoffice-spd-card-title{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex:1;
+    font-size:16px;
+    font-weight:700;
+    color:#1e293b;
+}
+
+.smartoffice-spd-card-title svg{
+    width:22px;
+    height:22px;
+    color:#2563eb;
+    flex-shrink:0;
+}
+
+/* Icon */
+.smartoffice-spd-accordion-icon{
+    width:22px;
+    height:22px;
+    flex-shrink:0;
+    transition:.3s ease;
+}
+
+.smartoffice-spd-accordion.active
+.smartoffice-spd-accordion-icon{
+    transform:rotate(180deg);
+}
+
+/* Body */
+/* Default tertutup */
+.smartoffice-spd-accordion-body{
+    max-height:0;
+    overflow:hidden;
+    padding:0 20px;
+    border-top:none;
+    transition:
+        max-height .35s ease,
+        padding .25s ease;
+}
+
+/* Saat terbuka */
+.smartoffice-spd-accordion.active
+.smartoffice-spd-accordion-body{
+    max-height:1500px;
+    padding:20px;
+    border-top:1px solid #eef2f7;
+}
+
+/* Timeline */
+.smartoffice-spd-timeline{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+/* Hari */
+.smartoffice-spd-timeline-day{
+    border:1px solid #e8eef5;
+    border-radius:14px;
+    padding:16px;
+    background:#f8fafc;
+    transition:.2s;
+}
+
+/* Judul Hari */
+.smartoffice-spd-timeline-day-title{
+    font-size:14px;
+    font-weight:700;
+    color:#2563eb;
+    margin-bottom:12px;
+}
+
+/* Empty */
+.smartoffice-spd-empty-state{
+    padding:40px 24px;
+    text-align:center;
+    font-size:14px;
+    line-height:1.6;
+    color:#94a3b8;
+    max-width:420px;
+    margin:auto;
+}
+
+
+/* ======================================================
+   SMARTSPD — DATA PENGIKUT - OK
+====================================================== */
+/* Container */
+.smartoffice-spd-pengikut-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 0;
+}
+
+/* Header */
+.smartoffice-spd-card-header,
+.smartoffice-spd-pengikut-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.smartoffice-spd-pengikut-card-header {
+    margin-bottom: 8px;
+}
+
+/* Card Pengikut */
+.smartoffice-spd-pengikut-item {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 14px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, .05);
+}
+
+/* Judul Pengikut */
+.smartoffice-spd-pengikut-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Form Pengikut */
+.smartoffice-spd-pengikut-item .smartoffice-spd-form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 6px;
+    margin-bottom: 14px;
+    box-sizing: border-box;
+}
+
+/* Label */
+.smartoffice-spd-pengikut-item .smartoffice-spd-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: .2px;
+    color: #334155;
+}
+
+/* Input */
+.smartoffice-spd-pengikut-item .smartoffice-spd-form-group input {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid #dbe2ea;
+    border-radius: 16px;
+    background: #f8fafc;
+    font-size: 14px;
+    color: #334155;
+    outline: none;
+    box-sizing: border-box;
+    transition: .2s ease;
+}
+
+/* Input Focus */
+.smartoffice-spd-pengikut-item .smartoffice-spd-form-group input:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .08);
+}
+
+/* Input Readonly */
+.smartoffice-spd-pengikut-item .smartoffice-spd-form-group input[readonly] {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+}
+
+/* Tombol Hapus */
+.smartoffice-spd-pengikut-remove {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 72px;
+    height: 34px;
+    padding: 0 12px;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    background: #fff5f5;
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.smartoffice-spd-pengikut-remove:hover {
+    background: #dc2626;
+    color: #ffffff;
+    border-color: #dc2626;
+    transform: translateY(-1px);
+}
+
+.smartoffice-spd-pengikut-remove svg {
+    width: 15px;
+    height: 15px;
+}
+
+/* Tombol Tambah */
+.smartoffice-spd-add-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.smartoffice-spd-add-button:hover {
+    background: #dbeafe;
+    border-color: #93c5fd;
+}
+
+.smartoffice-spd-add-button svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Tombol Tambah Disabled */
+.smartoffice-spd-add-button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* Empty State */
+.smartoffice-spd-empty-state {
+    border: 1px dashed #dbe3ef;
+    border-radius: 14px;
+    padding: 36px 24px;
+    text-align: center;
+    color: #64748b;
+}
+
+/* ======================================================
+   AUTOCOMPLETE WRAPPER
+====================================================== */
+.smartoffice-spd-autocomplete-wrapper{
+    position:relative;
+}
+
+/* ======================================================
+   AUTOCOMPLETE
+====================================================== */
+.smartoffice-spd-autocomplete{
+    position:absolute;
+    top:calc(100% + 6px);
+    left:0;
+    right:0;
+    background:#fff;
+    border:1px solid #dbe4f0;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:
+        0 8px 24px rgba(15,23,42,.12);
+    max-height:260px;
+    overflow-y:auto;
+    z-index:9999;
+}
+
+.smartoffice-spd-autocomplete-item{
+    padding:14px;
+    border:1px solid #e2e8f0;
+    border-radius:14px;
+    background:#ffffff;
+    cursor:pointer;
+    transition:.2s ease;
+}
+
+.smartoffice-spd-autocomplete-item:hover{
+    background:#eff6ff;
+    border-color:#2563eb;
+}
+
+.smartoffice-spd-autocomplete-item strong{
+    display:block;
+    font-size:14px;
+    font-weight:600;
+    color:#0f172a;
+    margin-bottom:4px;
+}
+
+.smartoffice-spd-autocomplete-item span{
+    display:block;
+    font-size:12px;
+    color:#64748b;
+    word-break:break-all;
+}
+
+.smartoffice-spd-autocomplete-empty{
+    padding:14px;
+    text-align:center;
+    font-size:13px;
+    color:#64748b;
+    border:1px dashed #cbd5e1;
+    border-radius:14px;
+    background:#f8fafc;
+}
+
+/* ======================================================
+   LAMPIRAN - OK
+====================================================== */
+/* Upload Box */
+.smartoffice-spd-upload-box{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    width:100%;
+    min-height:100px;
+    padding:22px 24px;
+    border:2px dashed #cbd5e1;
+    border-radius:16px;
+    background:#f8fafc;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.smartoffice-spd-upload-box:hover{
+    border-color:#2563eb;
+    background:#eff6ff;
+}
+
+/* Icon */
+.smartoffice-spd-upload-box svg{
+    width:38px;
+    height:38px;
+    color:#2563eb;
+}
+
+.smartoffice-spd-upload-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:52px;
+    height:52px;
+    flex-shrink:0;
+}
+
+.smartoffice-spd-upload-icon svg{
+    width:34px;
+    height:34px;
+}
+
+.smartoffice-spd-upload-content{
+    flex:1;
+}
+
+.smartoffice-spd-upload-content strong{
+    display:block;
+    margin-bottom:4px;
+}
+
+/* Judul */
+.smartoffice-spd-upload-box strong{
+    display:block;
+    font-size:15px;
+    color:#1e293b;
+}
+
+/* Format */
+.smartoffice-spd-upload-box p{
+    margin-top:2px;
+    font-size:13px;
+    color:#64748b;
+}
+
+/* Maksimal */
+.smartoffice-spd-upload-box small{
+    display:block;
+    margin-top:2px;
+    font-size:12px;
+    color:#94a3b8;
+}
+
+/* Nama File */
+#smartofficeSPDLampiranName{
+    display:block;
+    margin-top:10px;
+    font-size:13px;
+    font-weight:600;
+    color:#2563eb;
+    word-break:break-word;
+}
+
+/* Success */
+.smartoffice-spd-upload-box.success{
+    border-color:#16a34a;
+    background:#f0fdf4;
+}
+
+
+/* =========================================================
+   CARD KONFIRMASI & SUBMIT SPD
+========================================================= */
+.smartoffice-spd-submit-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    padding: 20px;
+    margin-top: 2px;
+
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 14px rgba(15, 23, 42, .045);
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   KONFIRMASI - OK
+========================================================= */
+.smartoffice-spd-confirm-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    position: relative;
+    cursor: pointer;
+}
+
+.smartoffice-spd-confirm-label > input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.smartoffice-spd-confirm-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    margin-top: 0px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+    transition:
+        background .2s ease,
+        border-color .2s ease;
+}
+
+.smartoffice-spd-confirm-checkbox::after {
+    content: "";
+    width: 5px;
+    height: 10px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) scale(0);
+    transition: transform .15s ease;
+}
+
+.smartoffice-spd-confirm-label
+> input:checked
++ .smartoffice-spd-confirm-checkbox {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.smartoffice-spd-confirm-label
+> input:checked
++ .smartoffice-spd-confirm-checkbox::after {
+    transform: rotate(45deg) scale(1);
+}
+
+.smartoffice-spd-confirm-label
+> input:focus-visible
++ .smartoffice-spd-confirm-checkbox {
+    outline: 3px solid rgba(37, 99, 235, .18);
+    outline-offset: 2px;
+}
+
+.smartoffice-spd-confirm-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.smartoffice-spd-confirm-text > strong {
+    color: #0f172a;
+    font-size: 14px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+.smartoffice-spd-confirm-text > span {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+.smartoffice-spd-submit-divider {
+    width: 100%;
+    height: 1px;
+    background: #edf1f6;
+}
+
+/* =========================================================
+   SMARTSPD — TOMBOL AJUKAN SPD - OK
+========================================================= */
+.smartoffice-spd-submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: fit-content;
+    min-width: 200px;
+    max-width: 100%;
+    min-height: 46px;
+    padding: 12px 18px;
+
+    flex: 0 0 auto;
+    align-self: center;
+    box-sizing: border-box;
+
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+
+    background: #2563eb;
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 750;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease,
+        transform .2s ease;
+}
+
+.smartoffice-spd-submit-button:hover:not(:disabled) {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    box-shadow: 0 5px 12px rgba(37, 99, 235, .18);
+}
+
+.smartoffice-spd-submit-button:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.smartoffice-spd-submit-button:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, .2);
+    outline-offset: 3px;
+}
+
+.smartoffice-spd-submit-button:disabled {
+    background: #cbd5e1;
+    border-color: #cbd5e1;
+    color: #ffffff;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* =========================================================
+   CATATAN BAWAH TOMBOL - OK
+========================================================= */
+.smartoffice-spd-submit-note {
+    margin: -5px 0 0;
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* =========================================================
+   SPINNER SUBMIT
+========================================================= */
+.smartoffice-spd-submit-spinner {
+    display: none;
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    border: 2px solid rgba(255, 255, 255, .4);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: smartofficeSPDRotate .7s linear infinite;
+}
+
+.smartoffice-spd-submit-button.loading
+.smartoffice-spd-submit-spinner {
+    display: inline-block;
+}
+
+@keyframes smartofficeSPDRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 1: CARD & PROGRESS
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-card {
+        padding: 13px;
+        gap: 8px;
+        border-radius: 15px;
+    }
+
+    .smartoffice-spd-form-card {
+        gap: 9px;
+    }
+
+    .smartoffice-spd-subtitle {
+        gap: 8px;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-subtitle svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    .smartoffice-spd-progress-card {
+        padding: 12px;
+        border-radius: 12px;
+        margin-top: -4px;
+        margin-bottom: 0px;
+    }
+
+    .smartoffice-spd-progress-header {
+        gap: 8px;
+        margin-bottom: 7px;
+    }
+
+    .smartoffice-spd-progress-info {
+        gap: 8px;
+    }
+
+    .smartoffice-spd-progress-icon {
+        width: 30px;
+        height: 30px;
+        border-radius: 9px;
+    }
+
+    .smartoffice-spd-progress-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .smartoffice-spd-progress-title strong {
+        font-size: 12px;
+        line-height: 1.3;
+    }
+
+    .smartoffice-spd-progress-title span {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-progress-percent {
+        padding: 5px 8px;
+        font-size: 11px;
+        border-radius: 8px;
+    }
+
+    .smartoffice-spd-progress-track {
+        height: 7px;
+    }
+
+    .smartoffice-spd-progress-footer {
+        gap: 5px;
+        margin-top: 8px;
+        font-size: 10px;
+    }
+
+    .smartoffice-spd-progress-live {
+        gap: 4px;
+        font-size: 10px;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 2: DATA PEGAWAI
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-card-pegawai .smartoffice-spd-form-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        row-gap: 9px;
+        column-gap: 9px;
+    }
+
+    .smartoffice-spd-card-pegawai .smartoffice-spd-form-group {
+        gap: 4px;
+    }
+
+    .smartoffice-spd-card-pegawai label {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .smartoffice-spd-card-pegawai input {
+        height: 36px;
+        padding: 0 9px;
+        border-radius: 10px;
+        font-size: 11px;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 3: DETAIL PERJALANAN
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-card-perjalanan .smartoffice-spd-form-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .smartoffice-spd-card-perjalanan .smartoffice-spd-form-group {
+        gap: 4px;
+    }
+
+    .smartoffice-spd-card-perjalanan label {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .smartoffice-spd-card-perjalanan input,
+    .smartoffice-spd-card-perjalanan select {
+        height: 36px;
+        padding: 0 9px;
+        border-radius: 10px;
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-card-perjalanan textarea {
+        min-height: 65px;
+        padding: 8px 9px;
+        border-radius: 10px;
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-card-perjalanan .smartoffice-spd-character-counter {
+        margin-top: 1px;
+        font-size: 10px;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 4: JADWAL PERJALANAN
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-jadwal-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .smartoffice-spd-field {
+        gap: 4px;
+        min-width: 0;
+    }
+
+    .smartoffice-spd-field label,
+    .smartoffice-spd-card-jadwal label {
+        font-size: 11px;
+        line-height: 1.3;
+        letter-spacing: 0;
+    }
+
+    .smartoffice-spd-field input,
+    .smartoffice-spd-field select,
+    .smartoffice-spd-card-jadwal input {
+        height: 36px;
+        padding: 0 9px;
+        border-radius: 10px;
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-field textarea {
+        min-height: 70px;
+        padding: 9px;
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-timeline {
+        gap: 10px;
+    }
+
+    .smartoffice-spd-timeline-day {
+        padding: 11px;
+        border-radius: 12px;
+    }
+
+    .smartoffice-spd-timeline-day-title {
+        margin-bottom: 9px;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .smartoffice-spd-empty-state {
+        padding: 22px 12px;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 5: TIPE PERJALANAN
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-trip-section {
+        gap: 7px;
+    }
+
+    .smartoffice-spd-trip-type {
+        gap: 8px;
+    }
+
+    .smartoffice-spd-trip-button {
+        min-height: 54px;
+        gap: 5px;
+        padding: 8px;
+        border-radius: 11px;
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .smartoffice-spd-trip-button svg {
+        width: 18px;
+        height: 18px;
+        flex-basis: 18px;
+    }
+
+    .smartoffice-spd-trip-lock-icon {
+        width: 12px;
+        height: 12px;
+        flex-basis: 12px;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 6: ACCORDION JADWAL
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-accordion {
+        border-radius: 13px;
+    }
+
+    .smartoffice-spd-accordion-header {
+        gap: 9px;
+        padding: 12px;
+    }
+
+    .smartoffice-spd-card-title {
+        gap: 7px;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-card-title svg,
+    .smartoffice-spd-accordion-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .smartoffice-spd-accordion-body {
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .smartoffice-spd-accordion.active .smartoffice-spd-accordion-body {
+        padding: 11px;
+    }
+}
+
+
+/* ======================================================
+   SMARTSPD — MOBILE: LOKASI & TIBA FULL WIDTH
+====================================================== */
+@media screen and (max-width: 768px) {
+
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-jadwal-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    /* Berangkat dan Pulang: tetap 2 kolom */
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-jadwal-grid
+    .smartoffice-spd-field:nth-child(1),
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-jadwal-grid
+    .smartoffice-spd-field:nth-child(2) {
+        grid-column: span 1;
+    }
+
+    /* Lokasi: satu baris penuh */
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-jadwal-grid
+    .smartoffice-spd-field:has(
+        input[id^="smartofficeSPD_LokasiHari"]
+    ) {
+        grid-column: 1 / -1;
+    }
+
+    /* Tiba: satu baris penuh */
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-jadwal-grid
+    .smartoffice-spd-field:has(
+        input[id^="smartofficeSPD_TibaHari"]
+    ) {
+        grid-column: 1 / -1;
+    }
+
+    /* Font dan input mobile */
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-field label {
+        font-size: 10px;
+    }
+
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-field input {
+        width: 100%;
+        min-width: 0;
+        height: 34px;
+        padding: 0 9px;
+        font-size: 10px;
+        box-sizing: border-box;
+    }
+}
+
+
+/* ======================================================
+   SMARTSPD — MOBILE: WRAP TEKS LOKASI HARI 2 & 3
+====================================================== */
+@media screen and (max-width: 768px) {
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-jadwal-grid
+    .smartoffice-spd-field:nth-child(3) {
+        min-width: 0;
+        overflow-wrap: anywhere;
+        word-break: normal;
+        white-space: normal;
+    }
+
+    .smartoffice-spd-timeline-day
+    .smartoffice-spd-jadwal-grid
+    .smartoffice-spd-field:nth-child(3) * {
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 7: DATA PENGIKUT
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-pengikut-container {
+        gap: 10px;
+    }
+
+    .smartoffice-spd-pengikut-card-header {
+        margin-bottom: 7px;
+        gap: 8px;
+    }
+
+    .smartoffice-spd-pengikut-item {
+        padding: 11px;
+        border-radius: 13px;
+    }
+
+    .smartoffice-spd-pengikut-title {
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-pengikut-item .smartoffice-spd-form-group {
+        gap: 4px;
+        margin-bottom: 10px;
+    }
+
+    .smartoffice-spd-pengikut-item .smartoffice-spd-form-group label {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .smartoffice-spd-pengikut-item .smartoffice-spd-form-group input {
+        height: 36px;
+        padding: 0 10px;
+        border-radius: 10px;
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-pengikut-remove {
+        min-width: 60px;
+        height: 28px;
+        gap: 4px;
+        padding: 0 8px;
+        border-radius: 8px;
+        font-size: 10px;
+    }
+
+    .smartoffice-spd-pengikut-remove svg {
+        width: 12px;
+        height: 12px;
+    }
+
+    .smartoffice-spd-add-button {
+        gap: 4px;
+        padding: 8px 11px;
+        border-radius: 10px;
+        font-size: 10px;
+    }
+
+    .smartoffice-spd-add-button svg {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 8: AUTOCOMPLETE
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-autocomplete {
+        top: calc(100% + 4px);
+        border-radius: 11px;
+        max-height: 210px;
+    }
+
+    .smartoffice-spd-autocomplete-item {
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .smartoffice-spd-autocomplete-item strong {
+        margin-bottom: 3px;
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-autocomplete-item span {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-autocomplete-empty {
+        padding: 10px;
+        font-size: 10px;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 9: LAMPIRAN
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-upload-box {
+        gap: 10px;
+        min-height: 76px;
+        padding: 12px;
+        border-radius: 12px;
+    }
+
+    .smartoffice-spd-upload-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .smartoffice-spd-upload-icon svg,
+    .smartoffice-spd-upload-box svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .smartoffice-spd-upload-box strong {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-upload-box p {
+        margin-bottom: 0;
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-upload-box small {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    #smartofficeSPDLampiranName {
+        margin-top: 7px;
+        font-size: 10px;
+    }
+}
+
+
+/* ======================================================
+   MOBILE 768px — BLOK 10: KONFIRMASI & SUBMIT
+====================================================== */
+@media (max-width: 768px) {
+    .smartoffice-spd-submit-card {
+        gap: 11px;
+        padding: 13px;
+        border-radius: 12px;
+    }
+
+    .smartoffice-spd-confirm-label {
+        gap: 8px;
+    }
+
+    .smartoffice-spd-confirm-checkbox {
+        width: 16px;
+        height: 16px;
+        border-radius: 5px;
+    }
+
+    .smartoffice-spd-confirm-text > strong {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .smartoffice-spd-confirm-text > span {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .smartoffice-spd-submit-button {
+        width: 100%;
+        min-width: 0;
+        min-height: 38px;
+        padding: 10px 14px;
+        gap: 8px;
+        border-radius: 9px;
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-submit-spinner {
+        width: 13px;
+        height: 13px;
+        border-width: 2px;
+    }
+
+    .smartoffice-spd-submit-note {
+        margin-top: -3px;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+}
+
+
+
+
+/* =========================================================
+   SMARTSPD BLUD
+   RIWAYAT SPD
+========================================================= */
+
+/* =========================================================
+   FILTER RIWAYAT SPD — MODERN - OK
+========================================================= */
+.smartoffice-spd-riwayat-filter {
+    display: grid;
+    grid-template-columns:
+        minmax(220px, 1.7fr)
+        minmax(135px, 1fr)
+        minmax(110px, .8fr)
+        minmax(155px, 1fr)
+        auto;
+    gap: 14px;
+    align-items: end;
+    padding: 18px;
+    margin-bottom: 11px;    
+    background: #ffffff;
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, .035);
+    box-sizing: border-box;
+}
+
+.smartoffice-spd-filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.smartoffice-spd-filter-group > label {
+    display: block;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+/* =========================================================
+   SEARCH - OK
+========================================================= */
+.smartoffice-spd-filter-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.smartoffice-spd-filter-search > svg {
+    position: absolute;
+    left: 12px;
+    color: #94a3b8;
+    pointer-events: none;
+    flex-shrink: 0;
+}
+
+.smartoffice-spd-filter-search input {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 0 12px 0 38px;
+    border: 1px solid #dbe3ed;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    box-sizing: border-box;
+    transition:
+        border-color .2s ease,
+        background .2s ease,
+        box-shadow .2s ease;
+}
+
+.smartoffice-spd-filter-search input::placeholder {
+    color: #94a3b8;
+}
+
+.smartoffice-spd-filter-search input:focus {
+    background: #ffffff;
+    border-color: #64748b;
+    box-shadow: 0 0 0 3px rgba(100, 116, 139, .10);
+}
+
+/* =========================================================
+   SELECT + SVG - OK
+========================================================= */
+.smartoffice-spd-filter-select-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.smartoffice-spd-filter-select-wrap > svg {
+    position: absolute;
+    left: 11px;
+    color: #94a3b8;
+    pointer-events: none;
+    flex-shrink: 0;
+}
+
+.smartoffice-spd-filter-select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 0 28px 0 34px;
+    border: 1px solid #dbe3ed;
+    border-radius: 9px;
+    background-color: #f8fafc;
+    color: #334155;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition:
+        border-color .2s ease,
+        background .2s ease,
+        box-shadow .2s ease;
+}
+
+.smartoffice-spd-filter-select:focus {
+    background-color: #ffffff;
+    border-color: #64748b;
+    box-shadow: 0 0 0 3px rgba(100, 116, 139, .10);
+}
+
+/* =========================================================
+   RESET FILTER — SOFT BLUE - OK
+========================================================= */
+.smartoffice-spd-filter-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 42px;
+    padding: 0 14px;
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 650;
+    white-space: nowrap;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease,
+        box-shadow .2s ease;
+}
+
+.smartoffice-spd-filter-reset svg {
+    flex-shrink: 0;
+}
+
+.smartoffice-spd-filter-reset:hover {
+    background: #dbeafe;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+}
+
+.smartoffice-spd-filter-reset:active {
+    background: #bfdbfe;
+}
+
+.smartoffice-spd-filter-reset:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+@media (max-width: 1100px) {
+    .smartoffice-spd-riwayat-filter {
+        grid-template-columns:
+            minmax(200px, 1.5fr)
+            repeat(2, minmax(120px, 1fr));
+
+        gap: 13px;
+    }
+
+    .smartoffice-spd-filter-search-group {
+        grid-column: span 2;
+    }
+
+    .smartoffice-spd-filter-reset-group {
+        grid-column: span 1;
+    }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+@media (max-width: 600px) {
+    .smartoffice-spd-riwayat-filter {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+        padding: 14px;
+        margin-bottom: 14px;
+
+        border-radius: 12px;
+    }
+
+    .smartoffice-spd-filter-search-group {
+        grid-column: 1 / -1;
+    }
+
+    .smartoffice-spd-filter-reset-group {
+        grid-column: 1 / -1;
+    }
+
+    .smartoffice-spd-filter-group > label {
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-filter-search input,
+    .smartoffice-spd-filter-select,
+    .smartoffice-spd-filter-reset {
+        height: 42px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .smartoffice-spd-riwayat-filter {
+        gap: 10px;
+        padding: 11px;
+    }
+
+    .smartoffice-spd-filter-select {
+        padding-left: 29px;
+        padding-right: 20px;
+        font-size: 11px;
+    }
+
+    .smartoffice-spd-filter-select-wrap > svg {
+        left: 8px;
+        width: 14px;
+        height: 14px;
+    }
+}
+
+
+/* =========================================================
+   RIWAYAT SPD
+   CARD
+========================================================= */
+
+/* =========================================================
+   LIST
+========================================================= */
+#smartofficeRiwayatSPDList{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+/* =========================================================
+   CARD
+========================================================= */
+.smartoffice-spd-riwayat-card{
+    position:relative;
+    width:100%;
+    box-sizing:border-box;
+    padding:15px 16px;
+    border:1px solid #e3e8ef;
+    border-radius:15px;
+    background:#fff;
+    box-shadow:
+        0 2px 5px rgba(15,23,42,.025),
+        0 8px 22px rgba(15,23,42,.035);
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        transform .2s ease;
+}
+
+.smartoffice-spd-riwayat-card:hover{
+    border-color:#d5dde7;
+    box-shadow:
+        0 5px 10px rgba(15,23,42,.03),
+        0 14px 30px rgba(15,23,42,.055);
+    transform:translateY(-1px);
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+.smartoffice-spd-riwayat-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    padding-bottom:7px;
+    border-bottom:1px solid #edf1f5;
+}
+
+.smartoffice-spd-riwayat-header-left{
+    min-width:0;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* =========================================================
+   SVG DOCUMENT ICON
+========================================================= */
+.smartoffice-spd-riwayat-icon{
+    width:42px;
+    height:42px;
+    flex:0 0 42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+    background:#eef4ff;
+    color:#2563eb;
+}
+
+.smartoffice-spd-riwayat-icon svg{
+    display:block;
+    width:22px;
+    height:22px;
+}
+
+/* =========================================================
+   HEADER TEXT
+========================================================= */
+.smartoffice-spd-riwayat-heading{
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+}
+
+.smartoffice-spd-riwayat-heading strong{
+    overflow:hidden;
+    color:#172033;
+    font-size:14px;
+    font-weight:750;
+    white-space:nowrap;
+    text-overflow:ellipsis;
+}
+
+.smartoffice-spd-riwayat-heading span{
+    color:#94a3b8;
+    font-size:11px;
+}
+
+/* =========================================================
+   STATUS SPD - OK
+========================================================= */
+.smartoffice-spd-riwayat-status{
+    flex-shrink:0;
+    padding:5px 9px;
+    border-radius:999px;
+    font-size:11px;
+    font-weight:700;
+    line-height:1.2;
+    text-align:center;
+    white-space:nowrap;
+}
+
+/* MENUNGGU */
+.smartoffice-spd-riwayat-status-waiting{
+    background:#fff7ed;
+    color:#c2410c;
+}
+
+/* DISETUJUI */
+.smartoffice-spd-riwayat-status-approved{
+    background:#ecfdf5;
+    color:#15803d;
+}
+
+/* DITOLAK */
+.smartoffice-spd-riwayat-status-rejected{
+    background:#fef2f2;
+    color:#dc2626;
+}
+
+/* REVISI */
+.smartoffice-spd-riwayat-status-revision{
+    background:#fffbeb;
+    color:#a16207;
+}
+
+/* DEFAULT */
+.smartoffice-spd-riwayat-status-default{
+    background:#f1f5f9;
+    color:#64748b;
+}
+
+/* =========================================================
+   JENIS PERJALANAN DINAS - OK
+========================================================= */
+.smartoffice-spd-riwayat-jenis-perjalanan {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    margin: 8px 0 14px;
+    border: 1px solid #d6e5ff;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #f0f6ff, #f8faff);
+    position: relative;
+    z-index: 0;
+}
+
+.smartoffice-spd-riwayat-jenis-perjalanan-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #2864ed;
+    background: #dfebff;
+}
+
+.smartoffice-spd-riwayat-jenis-perjalanan-icon svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    color: #2864ed;
+    flex-shrink: 0;
+}
+
+.smartoffice-spd-riwayat-jenis-perjalanan-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.smartoffice-spd-riwayat-jenis-perjalanan-info > span {
+    color: #71819a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.smartoffice-spd-riwayat-jenis-perjalanan-info > strong {
+    color: #183153;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   PERSON - OK
+========================================================= */
+.smartoffice-spd-riwayat-person{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    padding:0px 0 8px;
+}
+
+.smartoffice-spd-riwayat-person strong{
+    color:#172033;
+    font-size:14px;
+    font-weight:700;
+}
+
+.smartoffice-spd-riwayat-person span{
+    color:#64748b;
+    font-size:11px;
+}
+
+/* =========================================================
+   KEGIATAN - OK
+========================================================= */
+.smartoffice-spd-riwayat-section{
+    display:flex;
+    flex-direction:column;
+    gap:3px;
+    padding-bottom:8px;
+}
+
+.smartoffice-spd-riwayat-label,
+.smartoffice-spd-riwayat-section > span,
+.smartoffice-spd-riwayat-location > span{
+    color:#94a3b8;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.07em;
+}
+
+.smartoffice-spd-riwayat-section strong{
+    color:#334155;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* =========================================================
+   INFO GRID - OK
+========================================================= */
+.smartoffice-spd-riwayat-info-grid{
+    display:grid;
+    grid-template-columns:
+        repeat(4, minmax(0,1fr));
+    gap:8px;
+    margin:2px 0 11px;
+}
+
+.smartoffice-spd-riwayat-info-box{
+    min-width:0;
+    padding:9px 11px;
+    border:1px solid #e7ecf2;
+    border-radius:10px;
+    background:#f8fafc;
+}
+
+.smartoffice-spd-riwayat-info-box span{
+    display:block;
+    margin-bottom:4px;
+    color:#94a3b8;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.06em;
+}
+
+.smartoffice-spd-riwayat-info-box strong{
+    display:block;
+    overflow:hidden;
+    color:#334155;
+    font-size:12px;
+    font-weight:700;
+    line-height:1.3;
+    white-space:nowrap;
+    text-overflow:ellipsis;
+}
+
+/* =========================================================
+   LOKASI - OK
+========================================================= */
+.smartoffice-spd-riwayat-location {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    min-width: 0;
+    padding: 1px 0 10px;
+}
+
+.smartoffice-spd-riwayat-location > span {
+    flex-shrink: 0;
+}
+
+.smartoffice-spd-riwayat-location > strong {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   PENGIKUT - OK
+========================================================= */
+.smartoffice-spd-riwayat-followers{
+    padding:10px 0;
+    border-top:1px solid #edf1f5;
+}
+
+.smartoffice-spd-riwayat-followers-list{
+    display:grid;
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+    gap:6px 20px;
+    margin-top:5px;
+}
+
+.smartoffice-spd-riwayat-follower{
+    min-width:0;
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.smartoffice-spd-riwayat-follower-number{
+    width:22px;
+    height:22px;
+    flex:0 0 22px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:6px;
+    background:#2563eb;
+    color:#fff;
+    font-size:10px;
+    font-weight:800;
+}
+
+.smartoffice-spd-riwayat-follower-name{
+    min-width:0;
+    overflow:hidden;
+    color:#334155;
+    font-size:12px;
+    font-weight:650;
+    white-space:nowrap;
+    text-overflow:ellipsis;
+}
+
+/* =========================================================
+   STATUS SPJ - OK
+========================================================= */
+.smartoffice-spd-riwayat-spj{
+    margin-top:3px;
+    padding:8px 10px;
+    border-radius:9px;
+    background:#f8fafc;
+}
+
+.smartoffice-spd-riwayat-spj-label{
+    display:flex;
+    align-items:center;
+    gap:9px;
+}
+
+.smartoffice-spd-riwayat-spj-label > span{
+    color:#94a3b8;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.07em;
+}
+
+/* =========================================================
+   STATUS SPJ BADGE
+========================================================= */
+.smartoffice-spd-riwayat-spj-status{
+    display:inline-flex;
+    align-items:center;
+    min-height:20px;
+    padding:3px 8px;
+    border-radius:6px;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:.02em;
+}
+
+/* BELUM ADA */
+.smartoffice-spd-riwayat-spj-status-belum{
+    background:#e2e8f0;
+    color:#475569;
+}
+
+/* REVISI */
+.smartoffice-spd-riwayat-spj-status-revisi{
+    background:#ffedd5;
+    color:#c2410c;
+}
+
+/* SELESAI */
+.smartoffice-spd-riwayat-spj-status-selesai{
+    background:#dcfce7;
+    color:#15803d;
+}
+
+/* DIPROSES */
+.smartoffice-spd-riwayat-spj-status-proses{
+    background:#dbeafe;
+    color:#1d4ed8;
+}
+
+/* DEFAULT */
+.smartoffice-spd-riwayat-spj-status-default{
+    background:#e2e8f0;
+    color:#475569;
+}
+
+/* =========================================================
+   STATUS PEMBAYARAN - OK
+========================================================= */
+.smartoffice-spd-riwayat-payment {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 11px 12px;
+    margin-top: 8px;
+    border: 1px solid #e5eaf1;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.smartoffice-spd-riwayat-payment-label {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .07em;
+}
+
+.smartoffice-spd-riwayat-payment-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 7px;
+    font-size: 12px;
+    min-width: 0;
+}
+
+.smartoffice-spd-riwayat-payment-dot {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 50%;
+}
+
+.smartoffice-spd-riwayat-payment-status.is-paid {
+    color: #087443;
+}
+
+.smartoffice-spd-riwayat-payment-status.is-paid
+.smartoffice-spd-riwayat-payment-dot {
+    background: #16a36a;
+}
+
+.smartoffice-spd-riwayat-status.is-unpaid {
+    color: #a16207;
+}
+
+.smartoffice-spd-riwayat-status.is-unpaid
+.smartoffice-spd-riwayat-dot {
+    background: #e5a000;
+}
+
+.smartoffice-spd-riwayat-payment-date {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   CATATAN REVISI SPJ
+========================================================= */
+.smartoffice-spd-riwayat-revision {
+    margin-top: 10px;
+    padding: 11px 12px;
+    border: 1px solid #fed7aa;
+    border-radius: 9px;
+    background: #fff7ed;
+    color: #9a3412;
+}
+
+.smartoffice-spd-riwayat-revision > strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.smartoffice-spd-riwayat-revision > p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   FOOTER RIWAYAT SPD - OK
+========================================================= */
+.smartoffice-spd-riwayat-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #edf1f5;
+}
+
+/* ======================================================
+   TOMBOL DETAIL SPD — BIRU - OK
+====================================================== */
+.smartoffice-spd-riwayat-detail-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 34px;
+    padding: 0 12px;
+
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.smartoffice-spd-riwayat-detail-action:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+/* ======================================================
+   TOMBOL LIHAT SPD — HIJAU - OK
+====================================================== */
+.smartoffice-spd-riwayat-detail {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 34px;
+    padding: 0 12px;
+
+    border: 1px solid #16a34a;
+    border-radius: 8px;
+    background: #16a34a;
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.smartoffice-spd-riwayat-detail:hover {
+    background: #15803d;
+    border-color: #15803d;
+}
+
+.smartoffice-spd-riwayat-detail svg {
+    display: block;
+    flex-shrink: 0;
+}
+
+
+/* ======================================================
+   SMARTSPD BLUD — TOMBOL UBAH DOKUMEN RIWAYAT SPD
+====================================================== */
+.smartoffice-spd-riwayat-edit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 34px;
+    padding: 0 12px;
+
+    border: 1px solid #d97706;
+    border-radius: 8px;
+
+    background: #f59e0b;
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Hover */
+.smartoffice-spd-riwayat-edit:hover {
+    background: #d97706;
+    border-color: #b45309;
+    box-shadow: 0 2px 5px rgba(217, 119, 6, 0.18);
+}
+
+/* Focus keyboard */
+.smartoffice-spd-riwayat-edit:focus-visible {
+    outline: 2px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+/* Ikon SVG */
+.smartoffice-spd-riwayat-edit svg {
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Active */
+.smartoffice-spd-riwayat-edit:active {
+    transform: translateY(1px);
+}
+
+
+
+
+/* =========================================================
+   MORE BUTTON
+========================================================= */
+
+.smartoffice-spd-riwayat-more{
+
+    width:32px;
+
+    height:32px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:8px;
+
+    background:#fff;
+
+    color:#64748b;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease;
+
+}
+
+.smartoffice-spd-riwayat-more:hover{
+
+    background:#f8fafc;
+
+    border-color:#cbd5e1;
+
+    color:#1e293b;
+
+}
+
+.smartoffice-spd-riwayat-more svg{
+
+    display:block;
+
+}
+
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.smartoffice-spd-riwayat-empty{
+
+    min-height:180px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:6px;
+
+    color:#94a3b8;
+
+    text-align:center;
+
+}
+
+.smartoffice-spd-riwayat-empty-icon{
+
+    width:44px;
+
+    height:44px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:3px;
+
+    border-radius:12px;
+
+    background:#eff6ff;
+
+    color:#2563eb;
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width:900px){
+
+    .smartoffice-spd-riwayat-info-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width:768px){
+
+    .smartoffice-spd-riwayat-info-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:7px;
+
+    }
+
+    .smartoffice-spd-riwayat-followers-list{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width:430px){
+
+    .smartoffice-spd-riwayat-header{
+
+        align-items:flex-start;
+
+    }
+
+    .smartoffice-spd-riwayat-status{
+
+        max-width:120px;
+
+        white-space:normal;
+
+    }
+
+    .smartoffice-spd-riwayat-spj-label{
+
+        gap:7px;
+
+    }
+
+    .smartoffice-spd-riwayat-location{
+
+        align-items:flex-start;
+
+        flex-direction:column;
+
+        gap:3px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   SMARTSPD ACTION MENU
+========================================================== */
+
+.smartoffice-spd-action-menu{
+    position:fixed;
+    z-index:9999;
+    width:210px;
+    max-width:calc(100vw - 20px);
+    padding:6px;
+    background:#ffffff;
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+    box-shadow:0 12px 32px rgba(15,23,42,.14);
+    animation:smartofficeSPDActionMenuIn .14s ease-out;
+}
+
+.smartoffice-spd-action-menu-item{
+    width:100%;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 11px;
+    border:0;
+    border-radius:8px;
+    background:transparent;
+    color:#334155;
+    font-family:inherit;
+    font-size:13px;
+    font-weight:600;
+    text-align:left;
+    cursor:pointer;
+    transition:
+        background .15s ease,
+        color .15s ease;
+}
+
+.smartoffice-spd-action-menu-item:hover{
+    background:#f1f5f9;
+    color:#0f172a;
+}
+
+.smartoffice-spd-action-menu-item:active{
+    transform:scale(.98);
+}
+
+.smartoffice-spd-action-menu-item.danger{
+    color:#dc2626;
+}
+
+.smartoffice-spd-action-menu-item.danger:hover{
+    background:#fef2f2;
+    color:#b91c1c;
+}
+
+.smartoffice-spd-action-menu-icon{
+    width:20px;
+    height:20px;
+    flex:0 0 20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.smartoffice-spd-action-menu-icon svg{
+    display:block;
+}
+
+@keyframes smartofficeSPDActionMenuIn{
+
+    from{
+        opacity:0;
+        transform:translateY(-4px) scale(.98);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+
+}
+
+
+/* ==========================================================
+   SMARTSPD DETAIL MODAL
+========================================================== */
+.smartoffice-spd-detail-modal{
+    position: fixed;
+    inset: 0;
+    z-index: 10001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.smartoffice-spd-detail-backdrop{
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, .55);
+    backdrop-filter: blur(3px);
+}
+
+.smartoffice-spd-detail-dialog{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    width: min(900px, 100%);
+    max-height: calc(100vh - 40px);
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    box-shadow: 0 24px 70px rgba(15, 23, 42, .22);
+    animation: smartofficePengelolaanSPDDetailViewIn .18s ease-out;
+}
+
+.smartoffice-spd-detail-header{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 22px 10px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.smartoffice-spd-detail-eyebrow{
+    display: block;
+    margin-bottom: 4px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.smartoffice-spd-detail-header h2{
+    margin: 0;
+    color: #0f172a;
+    font-size: 18px;
+    line-height: 1.25;
+}
+
+.smartoffice-spd-detail-header p{
+    margin: 2px 0 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.smartoffice-spd-detail-close{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 9px;
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.smartoffice-spd-detail-close:hover{
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.smartoffice-spd-detail-close svg {
+    display: block;
+    width: 16px;
+    height: 16px;
+}
+
+.smartoffice-spd-detail-status-row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 22px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.smartoffice-spd-detail-status,
+.smartoffice-spd-detail-lock{
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .02em;
+}
+
+.smartoffice-spd-detail-status-waiting{
+    background:#fff7ed;
+    color:#c2410c;
+}
+
+.smartoffice-spd-detail-status-approved{
+    background:#ecfdf5;
+    color:#047857;
+}
+
+.smartoffice-spd-detail-status-rejected{
+    background:#fef2f2;
+    color:#b91c1c;
+}
+
+.smartoffice-spd-detail-status-revision{
+    background:#fffbeb;
+    color:#b45309;
+}
+
+.smartoffice-spd-detail-status-default{
+    background:#f1f5f9;
+    color:#475569;
+}
+
+.smartoffice-spd-detail-lock-locked{
+    background:#f1f5f9;
+    color:#475569;
+}
+
+.smartoffice-spd-detail-lock-open{
+    background:#ecfdf5;
+    color:#047857;
+}
+
+.smartoffice-spd-detail-body{
+    overflow-y:auto;
+    padding:18px 22px 24px;
+}
+
+.smartoffice-spd-detail-section{
+    padding:18px 0;
+    border-bottom:1px solid #eef2f7;
+}
+
+.smartoffice-spd-detail-section:first-child{
+    padding-top:0;
+}
+
+.smartoffice-spd-detail-section:last-child{
+    border-bottom:0;
+}
+
+.smartoffice-spd-detail-section-title{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-bottom: 11px;
+}
+
+.smartoffice-spd-detail-section-title > span{
+    color: #0f172a;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .03em;
+}
+
+.smartoffice-spd-detail-section-title small{
+    color:#64748b;
+    font-size: 12px;
+}
+
+.smartoffice-spd-detail-grid{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.smartoffice-spd-detail-field{
+    min-width: 0;
+    padding: 11px 12px;
+    background: #f8fafc;
+    border: 1px solid #eef2f7;
+    border-radius: 10px;
+}
+
+.smartoffice-spd-detail-field > span{
+    display: block;
+    margin-bottom: 4px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+}
+
+.smartoffice-spd-detail-field > strong{
+    display: block;
+    color: #1e293b;
+    font-size: 13px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.smartoffice-spd-detail-link{
+    display: inline-block;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+}
+
+.smartoffice-spd-detail-link:hover{
+    text-decoration:underline;
+}
+
+.smartoffice-spd-detail-schedule-list{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.smartoffice-spd-detail-schedule{
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+}
+
+.smartoffice-spd-detail-schedule-title{
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.smartoffice-spd-detail-schedule-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.smartoffice-spd-detail-schedule-grid
+.smartoffice-spd-detail-field{
+    background:#fff;
+}
+
+.smartoffice-spd-detail-followers{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.smartoffice-spd-detail-follower{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.smartoffice-spd-detail-follower-number{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 27px;
+    width: 27px;
+    height: 27px;
+    border-radius: 8px;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.smartoffice-spd-detail-follower-info{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.smartoffice-spd-detail-follower-info strong{
+    color: #1e293b;
+    font-size: 13px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.smartoffice-spd-detail-follower-info span{
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.smartoffice-spd-detail-note {
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid #eef2f7;
+}
+
+.smartoffice-spd-detail-note > span {
+    display: block;
+    margin-bottom: 5px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.smartoffice-spd-detail-note-content {
+    margin: 0;
+    padding: 0;
+    color: #334155;
+    font-size: 12px;
+    line-height: 1.55;
+    text-align: left;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.smartoffice-spd-detail-spj-status{
+    display:inline-flex;
+    padding:4px 8px;
+    border-radius:999px;
+    font-size:10px;
+    font-weight:800;
+    flex-shrink: 0;
+}
+
+.smartoffice-spd-detail-spj-status-belum{
+    background:#f1f5f9;
+    color:#64748b;
+}
+
+.smartoffice-spd-detail-spj-status-proses{
+    background:#eff6ff;
+    color:#2563eb;
+}
+
+.smartoffice-spd-detail-spj-status-revisi{
+    background:#fff7ed;
+    color:#c2410c;
+}
+
+.smartoffice-spd-detail-spj-status-selesai{
+    background:#ecfdf5;
+    color:#047857;
+}
+
+/* Judul SPJ: badge sejajar dengan teks */
+.smartoffice-spd-detail-spj-title {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.smartoffice-spd-detail-spj-title > span {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    line-height: 1;
+}
+
+.smartoffice-spd-detail-spj-title .smartoffice-spd-detail-spj-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    line-height: 1.2;
+    vertical-align: middle;
+}
+
+.smartoffice-spd-detail-empty{
+    padding:16px;
+    border:1px dashed #cbd5e1;
+    border-radius:10px;
+    color:#64748b;
+    font-size:12px;
+    text-align:center;
+}
+
+@keyframes smartofficeSPDDetailIn{
+    from{
+        opacity:0;
+        transform:translateY(8px) scale(.985);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+
+
+/* ==========================================================
+   SMARTSPD DETAIL MODAL
+   RESPONSIVE TABLET & MOBILE — MAX WIDTH 768PX
+
+   Fokus:
+   1. Menyesuaikan ukuran modal pada layar <= 768px.
+   2. Mengatur header, tombol tutup, dan status.
+   3. Mengatur grid data, jadwal SPD, dan pengikut.
+   4. Menangani teks panjang agar tidak merusak layout.
+   5. Memastikan body modal dapat di-scroll.
+   6. Hanya berlaku untuk modal detail SPD.
+========================================================== */
+@media (max-width: 768px) {
+
+    /* 1. Overlay modal */
+    .smartoffice-spd-detail-modal {
+        padding: 6px;
+        box-sizing: border-box;
+    }
+
+    /* 2. Dialog utama */
+    .smartoffice-spd-detail-dialog {
+        width: 100%;
+        max-width: none;
+        max-height: calc(100vh - 12px);
+        border-radius: 15px;
+    }
+
+    /* 3. Header modal */
+    .smartoffice-spd-detail-header {
+        gap: 4px;
+        padding: 10px 14px 4px;
+    }
+
+    /* 4. Area judul agar tidak mendorong tombol tutup */
+    .smartoffice-spd-detail-header > div {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .smartoffice-spd-detail-eyebrow {
+        font-size: 10px;
+        margin-bottom: 2px;
+    }
+
+    .smartoffice-spd-detail-header h2 {
+        font-size: 12px;
+    }
+
+    .smartoffice-spd-detail-header p {
+        font-size: 10px;
+        margin: 1px 0 0;
+    }
+
+    /* 5. Tombol tutup */
+    .smartoffice-spd-detail-close {
+        flex: 0 0 24px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .smartoffice-spd-detail-close svg {
+         width: 13px;
+        height: 13px;
+    }
+
+    /* 6. Baris badge status */
+    .smartoffice-spd-detail-status-row {
+        gap: 6px;
+        padding: 6px 14px;
+    }
+
+    .smartoffice-spd-detail-status,
+    .smartoffice-spd-detail-lock {
+        min-height: 20px;
+        padding: 3px 8px;
+        font-size: 8px;
+    }
+
+    /* 7. Body modal: area scroll utama */
+    .smartoffice-spd-detail-body {
+        padding: 10px 14px 4px;
+    }
+
+    /* 8. Section detail */
+    .smartoffice-spd-detail-section {
+        padding: 10px 0;
+    }
+   
+    /* 9. Judul section */
+    .smartoffice-spd-detail-section-title {
+        margin-bottom: 6px;
+    }
+
+    .smartoffice-spd-detail-section-title > span {
+        font-size: 10px;
+    }
+
+    .smartoffice-spd-detail-section-title small {
+        font-size: 10px;
+    }
+
+    /* 10. Grid data utama: dua kolom */
+    .smartoffice-spd-detail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    /* 11. Kartu data */
+    .smartoffice-spd-detail-field {
+        padding: 6px 10px;
+        border-radius: 9px;
+    }
+
+    .smartoffice-spd-detail-field > span {
+        margin-bottom: 2px;
+        font-size: 9px;
+    }
+
+    .smartoffice-spd-detail-field > strong {
+        font-size: 10px;
+        line-height: 1.35;
+    }
+
+    /* Samakan posisi link dokumen dengan Pengelolaan SPD */
+    .smartoffice-spd-detail-grid > .smartoffice-spd-detail-field:has(a) {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        min-width: 0;
+    }
+
+    .smartoffice-spd-detail-grid > .smartoffice-spd-detail-field:has(a) a {
+        align-self: flex-start;
+        text-align: left;
+        margin-left: 0;
+    }
+
+    /* 12. Link dokumen */
+    .smartoffice-spd-detail-link {
+        max-width: 100%;
+        font-size: 11px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+    }
+
+    /* 13. Daftar jadwal SPD */
+    .smartoffice-spd-detail-schedule-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px !important;
+    }
+
+    .smartoffice-spd-detail-schedule {
+        position: relative;
+        flex: 0 0 auto;
+        margin: 0 0 6px;
+        padding: 9px;
+        border: 1px solid #e8edf3;
+        border-radius: 10px;
+        background: #f8fafc;
+    }
+
+    .smartoffice-spd-detail-schedule-title {
+        margin-bottom: 2px;
+        font-size: 10px;
+    }
+
+    /* 14. Grid jadwal: empat field menjadi dua kolom */
+    .smartoffice-spd-detail-schedule-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .smartoffice-spd-detail-schedule-grid
+    .smartoffice-spd-detail-field {
+        min-width: 0;
+        padding: 9px 10px;
+        background: #fff;
+        border-radius: 9px;
+    }
+
+    .smartoffice-spd-detail-schedule-grid
+    .smartoffice-spd-detail-field > span {
+        font-size: 9px;
+        line-height: 1.45;
+    }
+
+    .smartoffice-spd-detail-schedule-grid
+    .smartoffice-spd-detail-field > strong {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .smartoffice-spd-detail-schedule-grid
+    .smartoffice-spd-detail-schedule-full {
+        grid-column: 1 / -1;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    /* 15. Daftar pengikut: dua kolom */
+    .smartoffice-spd-detail-followers {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .smartoffice-spd-detail-follower {
+        gap: 8px;
+        padding: 9px;
+    }
+
+    /* 16. Nomor pengikut tidak boleh menyusut */
+    .smartoffice-spd-detail-follower-number {
+        flex-basis: 18px;
+        width: 18px;
+        height: 18px;
+        font-size: 9px;
+    }
+
+    /* 17. Informasi pengikut */
+    .smartoffice-spd-detail-follower-info {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: 100%;
+        gap: 4px;
+    }
+
+    .smartoffice-spd-detail-follower-info strong {
+        font-size: 10px;
+    }
+
+    .smartoffice-spd-detail-follower-info span {
+        font-size: 9px;
+    }
+
+    /* 18. Catatan dan catatan revisi */
+    .smartoffice-spd-detail-note {
+        min-width: 0;
+        padding: 11px;
+        box-sizing: border-box;
+    }
+
+    .smartoffice-spd-detail-note > span {
+        margin-bottom: 5px;
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    .smartoffice-spd-detail-note-content {
+        font-size: 10px;
+        line-height: 1.6;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    /* 19. Badge status SPJ */
+    .smartoffice-spd-detail-spj-status {
+        font-size:9px;
+    }
+
+    .smartoffice-spd-detail-section-title.smartoffice-spd-detail-spj-title {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 8px !important;
+        min-height: 18px;
+    }
+
+    .smartoffice-spd-detail-section-title.smartoffice-spd-detail-spj-title > span {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        line-height: 18px !important;
+    }
+
+    .smartoffice-spd-detail-section-title.smartoffice-spd-detail-spj-title > strong {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        line-height: 1 !important;
+        padding: 4px 8px !important;
+        align-self: center !important;
+    }
+
+    /* 20. Kondisi data kosong */
+    .smartoffice-spd-detail-empty {
+        padding: 14px 12px;
+        font-size: 10px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+}
