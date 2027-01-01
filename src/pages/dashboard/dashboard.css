@@ -96,7 +96,7 @@ smartofficeDashboardHeaderFade{
 }
 
 /* ======================================================
-   LOGOUT BUTTON
+   LOGOUT BUTTON — SIMNAMBO GLASS
 ====================================================== */
 .smartoffice-dashboard-logout-button{
     position:relative;
@@ -106,24 +106,31 @@ smartofficeDashboardHeaderFade{
     justify-content:center;
     gap:8px;
     padding:10px 20px;
+
     background:
         linear-gradient(
-            180deg,
-            #FFFFFF 0%,
-            #FCFDFF 100%
+            135deg,
+            rgba(255,255,255,.98) 0%,
+            rgba(239,248,255,.96) 55%,
+            rgba(236,255,244,.96) 100%
         );
-    border:2px solid rgba(255,59,48,.22);
+
+    border:1.5px solid rgba(37,150,220,.28);
     border-radius:18px;
+
     backdrop-filter:blur(12px);
-    color:#FF3B30;
+
+    color:#1765C5;
     font-size:13px;
     font-weight:800;
     letter-spacing:.2px;
-    cursor:pointer;
+
     box-shadow:
-        0 8px 30px rgba(26,59,120,.08);
-    transition:
-        all .25s ease;
+        0 6px 20px rgba(20,105,190,.10),
+        inset 0 1px 0 rgba(255,255,255,.95);
+
+    cursor:pointer;
+    transition:all .25s ease;
 }
 
 /* GLOSSY EFFECT */
@@ -135,13 +142,14 @@ smartofficeDashboardHeaderFade{
     top:2px;
     height:48%;
     border-radius:16px;
+
     background:
         linear-gradient(
             180deg,
-            rgba(255,255,255,.95) 0%,
-            rgba(255,255,255,.55) 55%,
-            rgba(255,255,255,0) 100%
+            rgba(255,255,255,.95),
+            rgba(255,255,255,0)
         );
+
     pointer-events:none;
 }
 
@@ -151,27 +159,35 @@ smartofficeDashboardHeaderFade{
     height:18px;
     stroke-width:2.4;
     flex-shrink:0;
+    color:#16A34A;
 }
 
 /* HOVER */
 .smartoffice-dashboard-logout-button:hover{
     transform:translateY(-2px);
+
     background:
         linear-gradient(
-            180deg,
-            #FFFFFF 0%,
-            #FFF7F7 100%
+            135deg,
+            #EAF5FF 0%,
+            #F0F9FF 55%,
+            #ECFDF3 100%
         );
-    border-color:rgba(255,59,48,.35);
+
+    border-color:rgba(22,163,74,.4);
+
+    color:#0755B5;
+
     box-shadow:
-        0 12px 36px rgba(26,59,120,.12);
+        0 10px 28px rgba(37,99,235,.16),
+        0 0 14px rgba(34,211,238,.12);
 }
 
 /* ACTIVE */
 .smartoffice-dashboard-logout-button:active{
     transform:translateY(0) scale(.98);
     box-shadow:
-        0 6px 18px rgba(26,59,120,.10);
+        0 4px 12px rgba(26,59,120,.10);
 }
 
 /* ======================================================
